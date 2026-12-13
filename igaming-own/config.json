@@ -1,0 +1,19 @@
+{
+  "mode": "nexus_demo",
+  "nexus_base": "https://nexusggr.games",
+  "nexus_region": "eu",
+  "nexus_lang": "pt",
+  "nexus_currency": "USD",
+
+  "api_server": "https://api.nexusggr.com",
+  "agent_code": "",
+  "agent_token": "",
+  "agent_secret": "segredo-local-de-teste",
+  "lobby_url": "http://localhost:8000/",
+  "lang": "pt-br",
+  "page_size": 60,
+  "cache_seconds": 600,
+  "wallet": "demo",
+  "demo_start_balance": 1000,
+  "demo_rtp": 0.96
+}
